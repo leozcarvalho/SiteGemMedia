@@ -8,10 +8,10 @@
 <link rel="icon" href="assets/logo-icon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="grid-bg">
 
 <!-- Header -->
 <header class="header" id="header">
@@ -19,6 +19,7 @@
     <a href="#top" class="brand">
       <img src="assets/logo-icon.png" alt="GemMedia" class="brand__logo">
       <span class="brand__name">Gem<strong>Media</strong></span>
+      <span class="brand__tag">digital.studio</span>
     </a>
 
     <nav class="nav" id="nav">
@@ -43,10 +44,16 @@
 
   <!-- Hero -->
   <section class="hero">
+    <div class="orb orb--blue"></div>
+    <div class="orb orb--cyan"></div>
+    <div class="orb orb--violet"></div>
+    <div class="dot" style="top: 18%; left: 8%; animation-delay: 0s;"></div>
+    <div class="dot" style="top: 62%; left: 88%; animation-delay: 2s;"></div>
+    <div class="dot" style="top: 82%; left: 14%; animation-delay: 4s;"></div>
     <div class="container hero__inner">
-      <div class="hero__content">
-        <span class="eyebrow">Sites • Tráfego Pago</span>
-        <h1>Presença digital que <span class="text-accent">gera resultado</span> para o seu negócio</h1>
+      <div class="hero__content reveal">
+        <span class="eyebrow code-deco">// sites · tráfego pago</span>
+        <h1>Presença digital que <span class="gradient-text">gera resultado</span> para o seu negócio</h1>
         <p class="hero__lead">
           A GemMedia transforma pequenos negócios em marcas digitais completas: criamos sites que convertem
           e gerenciamos campanhas de tráfego pago com foco em performance.
@@ -75,17 +82,17 @@
         </div>
       </div>
 
-      <div class="hero__visual" aria-hidden="true">
+      <div class="hero__visual reveal" aria-hidden="true">
         <div class="hero__card hero__card--1">
-          <span class="dot dot--sapphire"></span>
+          <span class="pulse-dot pulse-dot--cyan"></span>
           <span>Site institucional no ar</span>
         </div>
         <div class="hero__card hero__card--2">
-          <span class="dot dot--light"></span>
+          <span class="pulse-dot pulse-dot--blue"></span>
           <span>Landing page publicada</span>
         </div>
         <div class="hero__card hero__card--3">
-          <span class="dot dot--sapphire"></span>
+          <span class="pulse-dot pulse-dot--cyan"></span>
           <span>Campanha de tráfego ativa</span>
         </div>
       </div>
@@ -95,14 +102,14 @@
   <!-- Serviços -->
   <section class="services" id="servicos">
     <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">O que fazemos</span>
-        <h2>Três produtos, um único objetivo: crescer o seu negócio</h2>
+      <div class="section-head reveal">
+        <span class="eyebrow code-deco">// 01 · o que fazemos</span>
+        <h2>Três produtos, um único objetivo: <span class="gradient-text">crescer o seu negócio</span></h2>
         <p class="section-lead">Serviços pensados para pequenos negócios que precisam de presença digital profissional sem complicação.</p>
       </div>
 
       <div class="cards cards--3">
-        <article class="card">
+        <article class="card card-gradient reveal">
           <div class="card__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
           </div>
@@ -115,7 +122,7 @@
           </ul>
         </article>
 
-        <article class="card">
+        <article class="card card-gradient reveal">
           <div class="card__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M3 4h18v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4z"/><path d="M3 8h18"/><circle cx="6" cy="6" r=".6"/><circle cx="8.5" cy="6" r=".6"/><circle cx="11" cy="6" r=".6"/></svg>
           </div>
@@ -128,7 +135,7 @@
           </ul>
         </article>
 
-        <article class="card">
+        <article class="card card-gradient reveal">
           <div class="card__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg>
           </div>
@@ -147,28 +154,28 @@
   <!-- Processo -->
   <section class="process" id="processo">
     <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Como funciona</span>
-        <h2>Um processo simples, do primeiro contato ao resultado</h2>
+      <div class="section-head reveal">
+        <span class="eyebrow code-deco">// 02 · como funciona</span>
+        <h2>Um processo simples, <span class="gradient-text">do primeiro contato ao resultado</span></h2>
       </div>
 
       <div class="steps">
-        <div class="step">
+        <div class="step reveal">
           <span class="step__number">01</span>
           <h3>Conversa inicial</h3>
           <p>Entendemos o seu negócio, objetivos e desafios pelo WhatsApp ou reunião online.</p>
         </div>
-        <div class="step">
+        <div class="step reveal">
           <span class="step__number">02</span>
           <h3>Proposta sob medida</h3>
           <p>Montamos uma proposta clara de escopo, prazo e investimento para o seu projeto.</p>
         </div>
-        <div class="step">
+        <div class="step reveal">
           <span class="step__number">03</span>
           <h3>Execução</h3>
           <p>Desenvolvemos o site ou a campanha com atualizações periódicas.</p>
         </div>
-        <div class="step">
+        <div class="step reveal">
           <span class="step__number">04</span>
           <h3>Lançamento e suporte</h3>
           <p>Colocamos no ar e acompanhamos os resultados, com ajustes contínuos.</p>
@@ -179,13 +186,14 @@
 
   <!-- Sobre -->
   <section class="about" id="sobre">
+    <div class="orb orb--violet" style="top: 10%; left: -10%;"></div>
     <div class="container about__inner">
-      <div class="about__visual" aria-hidden="true">
+      <div class="about__visual reveal" aria-hidden="true">
         <img src="assets/logo-icon.png" alt="GemMedia" class="about__logo">
       </div>
-      <div class="about__content">
-        <span class="eyebrow">Sobre a GemMedia</span>
-        <h2>Feita para pequenos negócios que querem pensar grande</h2>
+      <div class="about__content reveal">
+        <span class="eyebrow code-deco">// 03 · sobre a gemmedia</span>
+        <h2>Feita para pequenos negócios que querem <span class="gradient-text">pensar grande</span></h2>
         <p>
           A GemMedia nasceu para ser a parceira digital de pequenos negócios que precisam de um site profissional
           ou de uma estratégia de aquisição de clientes — sem depender de grandes agências ou soluções genéricas.
@@ -200,9 +208,10 @@
 
   <!-- Contato -->
   <section class="contact" id="contato">
-    <div class="container contact__inner">
-      <span class="eyebrow eyebrow--light">Vamos conversar?</span>
-      <h2>Fale com a GemMedia agora mesmo</h2>
+    <div class="orb orb--blue" style="top: -10%; left: 30%;"></div>
+    <div class="container contact__inner reveal">
+      <span class="eyebrow code-deco">// 04 · vamos conversar?</span>
+      <h2>Fale com a <span class="gradient-text">GemMedia</span> agora mesmo</h2>
       <p class="contact__lead">
         Conte um pouco sobre o seu negócio e descubra como podemos ajudar com site ou tráfego pago.
       </p>
@@ -243,6 +252,7 @@
 </footer>
 
 <a class="whatsapp-float" href="https://wa.me/5519991181710?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20GemMedia" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <span class="whatsapp-float__tooltip">Fale com a gente</span>
   <svg viewBox="0 0 24 24" class="icon-whatsapp" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.868-2.03-.967-.273-.099-.472-.148-.67.15-.198.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2C6.478 2 2 6.477 2 12c0 1.99.583 3.845 1.588 5.404L2 22l4.71-1.55A9.94 9.94 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12.001 2zm0 18.09c-1.71 0-3.303-.502-4.646-1.365l-.333-.21-3.147 1.035 1.03-3.07-.217-.324A8.08 8.08 0 0 1 3.91 12c0-4.463 3.63-8.09 8.091-8.09 4.462 0 8.09 3.627 8.09 8.09 0 4.462-3.628 8.09-8.09 8.09z"/></svg>
 </a>
 
