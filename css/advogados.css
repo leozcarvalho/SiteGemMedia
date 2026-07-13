@@ -1,0 +1,80 @@
+/* ===== GemMedia · Advocacia — identidade visual dedicada ===== */
+/* Carregado depois de style.css: reescreve os tokens de cor e tipografia
+   para um registro mais sóbrio e editorial, adequado ao nicho jurídico. */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+:root {
+  --bg: #0B0E13;
+  --bg-soft: #11151C;
+  --surface: rgba(22, 27, 36, 0.6);
+  --surface-solid: #151A22;
+  --border: rgba(196, 160, 92, 0.16);
+  --border-strong: rgba(196, 160, 92, 0.32);
+
+  --blue: #1E3A5F;
+  --cyan: #C4A05C;
+  --violet: #7C6A46;
+  --sapphire: #1E3A5F;
+  --light-blue: #DFC589;
+
+  --ink: #F2EEE4;
+  --ink-muted: #A6A195;
+  --ink-faint: #6C685D;
+
+  --whatsapp: #25D366;
+
+  --gradient-brand: linear-gradient(135deg, #1E3A5F 0%, #C4A05C 100%);
+  --gradient-text: linear-gradient(135deg, #C4A05C 0%, #E4C888 50%, #7C6A46 100%);
+}
+
+body.grid-bg {
+  background-image:
+    linear-gradient(rgba(196, 160, 92, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(196, 160, 92, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  background-color: var(--bg);
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  letter-spacing: 0;
+}
+
+.eyebrow { color: var(--cyan); }
+.code-deco { color: rgba(196, 160, 92, 0.75); }
+
+/* Orbs mais discretos — sem o brilho neon do site principal */
+.orb { opacity: 0.14; filter: blur(150px); }
+.orb--violet { opacity: 0.1; }
+
+.dot { background: var(--cyan); }
+.pulse-dot--cyan { background: var(--cyan); box-shadow: 0 0 0 4px rgba(196, 160, 92, 0.25); }
+.pulse-dot--blue { background: var(--blue); box-shadow: 0 0 0 4px rgba(30, 58, 95, 0.3); }
+
+.card-gradient::before {
+  background: linear-gradient(135deg, transparent 30%, rgba(196, 160, 92, 0.35) 50%, transparent 70%);
+}
+
+.card__icon {
+  background: linear-gradient(135deg, rgba(30, 58, 95, 0.35), rgba(196, 160, 92, 0.2));
+}
+.card__icon svg { stroke: var(--cyan); }
+
+.card__list li::before {
+  background: var(--cyan);
+  box-shadow: 0 0 6px rgba(196, 160, 92, 0.7);
+}
+
+.step__number { background: var(--gradient-text); -webkit-background-clip: text; background-clip: text; }
+
+.btn--primary {
+  box-shadow: 0 8px 28px rgba(196, 160, 92, 0.18);
+}
+.btn--primary:hover {
+  box-shadow: 0 10px 40px rgba(196, 160, 92, 0.32);
+}
+
+.about__visual::before {
+  background: radial-gradient(circle, rgba(196, 160, 92, 0.16), transparent 70%);
+}
